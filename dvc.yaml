@@ -9,7 +9,7 @@ stages:
       - data/processed/test_data.csv
 
   train:
-    cmd: python train.py --train-data data/processed/train_data.csv --model-out models/model.pkl --epochs ${training.epochs} --lr ${training.lr}
+    cmd: python train.py --train-data data/processed/train_data.csv --model-out models/model.pkl 
     deps:
       - train.py
       - data/processed/train_data.csv
