@@ -1,0 +1,5 @@
+outs:
+- md5: 49ce6d58c71f825e52609c5b94b8c2e5
+  size: 5484
+  hash: md5
+  path: possum.csv
